@@ -48,18 +48,7 @@ Build and Run
 
 4. Run the generated executable.
 
-📁 Project Structure
 
-Snake/
-│
-├── main.cpp
-├── assets/
-│   └── sounds/
-│
-├── highscore.json
-└── README.md
-
-The structure above is illustrative; update it to match your actual project files.
 
 📚 What I Learned
 
@@ -76,8 +65,6 @@ Through this project, I explored:
 🎯 Project Goals
 
 This project is part of my journey toward improving my C++ programming and game development skills.
-
-More improvements and features may be added in the future.
 
 ---
 
